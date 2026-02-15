@@ -18,9 +18,11 @@ The Breast Cancer Wisconsin (Diagnostic) dataset from scikit-learn contains 569 
 | XGBoost                    | 0.9561   | 1.0000 | 0.9351    | 1.0000 | 0.9664 | 0.9076
 
 ## Observations on model performance
-- Logistic Regression: Very good baseline (linearly separable data).  
-- Decision Tree Classifier: Slightly lower because of overfitting on small dataset.  
-- kNN: Works well but sensitive to feature scales.  
-- Naive Bayes: Fast and decent assuming feature independence.  
-- Random Forest: Best overall – ensemble reduces variance.  
-- XGBoost: Similar to Random Forest, very high performance.
+|ML Model Name|Observation about model performance|
+|---|---|
+|Logistic Regression|Very good baseline (linearly separable data).| 
+|Decision Tree Classifier|Slightly lower because of overfitting on small dataset.|
+|kNN|Works well but sensitive to feature scales.|
+|Naive Bayes|Fast and decent assuming feature independence.|
+|Random Forest|Best overall – ensemble reduces variance.|
+|XGBoost|Similar to Random Forest, very high performance.|
